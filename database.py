@@ -44,7 +44,7 @@ def theme_linear_gradient():
     <style>
     .stApp{
        background: linear-gradient(135deg, #083f3a 0%, #0f766e 52%, #134e4a 100%);
-       color: #f8fafc;
+       color: #465953;
        }
     [data-testid="stHeader"]{
        display: none;
@@ -58,7 +58,7 @@ def theme_linear_gradient():
 
 [data-testid="stSidebarContent"]{
     background: #062e2b;
-    color: #f8fafc;
+    color: #f8fcfa;
 }
 
 [data-testid="stSidebarNav"]{
