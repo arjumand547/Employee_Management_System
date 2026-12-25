@@ -17,7 +17,7 @@ st.markdown("""
 
 with st.form(key="add_employee"):
     with st.container(border=True):
-        st.title("Add Employee Form")
+        st.title("➕ Add Employee")
         col1,col2,col3 = st.columns(3)
         with col1:
             name = st.text_input("Enter Employee Name")

@@ -15,7 +15,7 @@ df = pd.read_sql("SELECT * FROM Employee ORDER BY Employee_ID",
                  con)
 con.close()
 
-st.title("Edit Employee Data")
+st.title("✏️ Edit Employee")
 
 if "editing" not in st.session_state:
     st.session_state["editing"] = False

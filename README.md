@@ -56,11 +56,14 @@ Employee_Management_System/
 │   └── reports_bottom.png
 │
 └── pages/
-    ├── 📮 Add Employee Form.py
-    ├── 💎 Dashboard.py
-    ├── 🎨 Edit_Database.py
-    └── 📑 Reports.py
+    ├── home.py
+    ├── dashboard.py
+    ├── add_employee.py
+    ├── edit_employee.py
+    └── reports.py
 ```
+
+The sidebar navigation is ordered as **Home**, **Dashboard**, **Add Employee**, **Edit Employee**, and **Reports**.
 
 ---
 

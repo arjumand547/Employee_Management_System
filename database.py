@@ -43,35 +43,64 @@ def theme_linear_gradient():
     st.markdown("""
     <style>
     .stApp{
-       background: linear-gradient(135deg,#1B5299,#000000,#1B5299);
-       color: white;
+       background: linear-gradient(135deg, #083f3a 0%, #0f766e 52%, #134e4a 100%);
+       color: #f8fafc;
        }
     [data-testid="stHeader"]{
        display: none;
     }
     [data-testid="stSidebar"]{
-    background-color: #000000;
-    color: #FFFFFF;
-    }
-    [data-testid="stSidebar"]{
-    background: #000000;
-    min-width:230px;
-    max-width:230px;
-    backdrop-filter: blur(15px);
-    border-right: 1px solid rgba(255,255,255,0.15);
-    }
-    [data-testid="stSidebar"]{
-    background:#000000;
-    color:white;
+    background: #062e2b;
+    min-width: 250px;
+    max-width: 250px;
+    border-right: 1px solid rgba(94,234,212,0.24);
 }
 
 [data-testid="stSidebarContent"]{
-    background:#000000;
-    color:#FFFFFF;
+    background: #062e2b;
+    color: #f8fafc;
 }
 
 [data-testid="stSidebarNav"]{
-    background:#000000;
+    background: #062e2b;
+}
+[data-testid="stSidebarNav"] a{
+    border-radius: 10px;
+    margin: 3px 8px;
+}
+[data-testid="stSidebarNav"] a:hover,
+[data-testid="stSidebarNav"] [aria-selected="true"]{
+    background: rgba(45,212,191,0.18);
+}
+.block-container{
+    max-width: 1180px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+h1, h2, h3, p, label, span{
+    color: #f8fafc;
+}
+[data-testid="stContainer"], [data-testid="stExpander"], [data-testid="stForm"]{
+    background: rgba(6,78,71,0.38);
+    border: 1px solid rgba(153,246,228,0.18);
+    border-radius: 16px;
+}
+[data-testid="stExpander"]{
+    overflow: hidden;
+}
+[data-testid="stTabs"] [role="tab"]{
+    color: #ccfbf1;
+}
+[data-testid="stTabs"] [aria-selected="true"]{
+    color: #ffffff;
+    border-bottom-color: #5eead4;
+}
+div[data-testid="stDataFrame"], .stDataFrame{
+    border-radius: 12px;
+    overflow: hidden;
+}
+hr{
+    border-color: rgba(153,246,228,0.22);
 }
        </style>""", unsafe_allow_html=True)
 
@@ -95,37 +124,44 @@ def set_sidebarFont():
 
 
 def set_layout():
-    col1, col2 = st.columns([8, 1])
-    with col1:
-        st.markdown(
-            """
-            <h1 style='margin-top:-20px'>
-            💾 Employee Management System
+    st.markdown(
+        """
+        <div style="margin: 0 0 1.25rem 0;">
+            <p style="margin:0; color:#99f6e4; font-size:0.82rem; font-weight:700; letter-spacing:0.14em;">
+                EMPLOYEE OPERATIONS
+            </p>
+            <h1 style="margin:0.15rem 0 0.35rem 0; font-size:2.35rem;">
+                👥 Employee Management System
             </h1>
-            """,
-            unsafe_allow_html=True
-        )
+            <p style="max-width:760px; color:#d1fae5; margin:0;">
+                Manage employee records, review workforce insights, and export reports from one organized workspace.
+            </p>
+        </div>
+        """,
+        unsafe_allow_html=True
+    )
 
 
 
 def kpi_card(icon,title,value):
     st.markdown(f"""
         <div style="
-            background-color:#2E5266;
-            padding:18px;
-            border-radius:15px;
-            height: 280px;
+            background: linear-gradient(145deg, rgba(20,184,166,0.30), rgba(6,78,71,0.72));
+            border: 1px solid rgba(153,246,228,0.22);
+            padding:20px;
+            border-radius:16px;
+            height: 150px;
             display: flex;
             flex-direction: column;
             text-align:center;
             color:#FFFFFF;
-            box-shadow:0px 4px 10px rgba(0,0,0,0.3);
+            box-shadow:0px 8px 22px rgba(4,47,46,0.28);
         ">
-            <div style="font-size:35px;">{icon}</div>
-            <div style="font-size:18px;font-weight:bold;">
+            <div style="font-size:30px;">{icon}</div>
+            <div style="font-size:15px;font-weight:650;">
                 {title}
             </div>
-            <div style="font-size:28px;font-weight:700;">
+            <div style="font-size:26px;font-weight:800;">
                 {value}
             </div>
         </div>
@@ -199,34 +235,34 @@ def customize_widgets():
 
     /* Normal st.button */
     .stButton > button {
-        background-color: #EA2B1F;
+        background-color: #14b8a6;
         color: white;
         border: none;
         border-radius: 10px;
         padding: 10px;
-        font-size: 20px;
+        font-size: 16px;
         font-weight: bold;
     }
 
     /* Form submit button */
     .stFormSubmitButton > button {
-        background-color: #EA2B1F;
+        background-color: #14b8a6;
         color: white;
         border: none;
         border-radius: 10px;
         padding: 10px;
-        font-size: 20px;
+        font-size: 16px;
         font-weight: bold;
     }
 
     /* Download button */
     .stDownloadButton > button {
-        background-color: #EA2B1F;
+        background-color: #14b8a6;
         color: white;
         border: none;
         border-radius: 10px;
         padding: 10px;
-        font-size: 20px;
+        font-size: 16px;
         font-weight: bold;
     }
 
@@ -234,9 +270,9 @@ def customize_widgets():
     .stButton > button:hover,
     .stFormSubmitButton > button:hover,
     .stDownloadButton > button:hover {
-        background-color: #C91F15;
+        background-color: #0d9488;
         color: white;
-        border: 2px solid white;
+        border: 1px solid #ccfbf1;
     }
 
     </style>

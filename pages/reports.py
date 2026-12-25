@@ -11,7 +11,7 @@ customize_widgets()
 con, cur = create_connection()
 df=pd.read_sql("SELECT * FROM Employee ORDER BY Employee_ID",con)
 
-st.title("Reports")
+st.title("📑 Reports")
 with st.expander("View full table"):
     st.dataframe(df,hide_index=True,width="stretch")
     csv = df.to_csv(index=False).encode("utf-8")
